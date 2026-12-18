@@ -212,8 +212,8 @@ Create one Grafana alert rule:
 
 - **Student**: Nivedita Nigam (`202401100400133`)
 - **Docker Hub Images**:
-  - Backend: `niviaa/food-ordering-backend:1.0.0` ([`backend/Dockerfile`](backend/Dockerfile))
-  - Frontend: `niviaa/food-ordering-frontend:1.0.0` ([`frontend/Dockerfile`](frontend/Dockerfile))
+  - Backend: `niviaa/food-ordering-backend:1.0.0` (https://hub.docker.com/r/niviaa/food-ordering-backend) ([`backend/Dockerfile`](backend/Dockerfile))
+  - Frontend: `niviaa/food-ordering-frontend:1.0.0` (https://hub.docker.com/r/niviaa/food-ordering-frontend) ([`frontend/Dockerfile`](frontend/Dockerfile))
 - **Docker Compose**: [`docker-compose.yml`](docker-compose.yml)
 - **Kubernetes Manifests (Q1)**: [`k8s/`](k8s/) (`00-namespace.yaml` through `07-ingress.yaml`)
 - **Monitoring & Alerting (Q2)**:
@@ -272,7 +272,7 @@ kubectl port-forward -n food-ordering svc/grafana 3000:3000
 - **Frontend & Demo Order**: [`screenshots/01-frontend-demo-order.png`](screenshots/01-frontend-demo-order.png)
 - **Prometheus Targets (`food-ordering-spring` UP)**: [`screenshots/02-prometheus-targets.png`](screenshots/02-prometheus-targets.png)
 - **PromQL Queries**: [`screenshots/03a-promql-request-rate.png`](screenshots/03a-promql-request-rate.png), [`screenshots/03b-promql-p95-latency.png`](screenshots/03b-promql-p95-latency.png), [`screenshots/03c-promql-5xx-rate.png`](screenshots/03c-promql-5xx-rate.png)
-- **Grafana Dashboard (`Food Ordering Application Performance`)**: [`screenshots/04-grafana-dashboard.png`](screenshots/04-grafana-dashboard.png) and [`monitoring/grafana/dashboards/food-ordering-performance.json`](monitoring/grafana/dashboards/food-ordering-performance.json)
+- **Grafana Dashboard (`Food Ordering Application Performance`)**: [`screenshots/04-grafana-dashboard.png`](screenshots/04-grafana-dashboard.png) and [`monitoring/grafana/dashboards/food-ordering-performance.json`](monitoring/grafana/dashboards/food-ordering-performance.json) (`kube-state-metrics` is not installed in the cluster, so Panel 4 monitors backend availability using `up{job="food-ordering-spring"}`).
 - **Grafana Latency Alert (`High P95 HTTP Response Latency` Firing)**: [`screenshots/05-grafana-alert-firing.png`](screenshots/05-grafana-alert-firing.png)
 
 
