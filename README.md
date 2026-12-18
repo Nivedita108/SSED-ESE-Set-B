@@ -208,3 +208,17 @@ Create one Grafana alert rule:
 
 ---
 
+## Implementation Summary & Submission Files
+
+- **Dockerfiles**: [`backend/Dockerfile`](backend/Dockerfile), [`frontend/Dockerfile`](frontend/Dockerfile), [`docker-compose.yml`](docker-compose.yml)
+- **Docker Hub Images**: `niviaa/food-ordering-backend:1.0.0`, `niviaa/food-ordering-frontend:1.0.0`
+- **Kubernetes Manifests (Q1)**: [`k8s/`](k8s/) (`00-namespace.yaml` through `07-ingress.yaml`)
+- **Monitoring & Alerting (Q2)**:
+  - Prometheus config: [`prometheus/prometheus.yml`](prometheus/prometheus.yml)
+  - Grafana datasource, dashboard JSON, and latency alert rule: [`monitoring/grafana/`](monitoring/grafana/)
+  - Kubernetes monitoring manifests: [`monitoring/k8s/`](monitoring/k8s/)
+- **Screenshots & Evidence**: [`screenshots/`](screenshots/)
+- **Setup, Commands & Verification**: See [`DEPLOYMENT.md`](DEPLOYMENT.md) and [`monitoring/README.md`](monitoring/README.md).
+
+
+
